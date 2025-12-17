@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: a7e771e173263424d8bf025851a33bac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3983490874183692203
+    second: towers_large_0
+  - first:
+      213: -1201053040468616773
+    second: towers_large_1
+  - first:
+      213: 3618413941981310034
+    second: towers_large_2
+  - first:
+      213: 7591060209528328260
+    second: towers_large_3
+  - first:
+      213: -7806068621316413197
+    second: towers_large_4
+  - first:
+      213: 3682541664876784653
+    second: towers_large_5
+  - first:
+      213: -6150882971606458798
+    second: towers_large_6
+  - first:
+      213: -978346498532710654
+    second: towers_large_7
+  - first:
+      213: -1216372128710802377
+    second: towers_large_8
+  - first:
+      213: 2130441935419134139
+    second: towers_large_9
+  - first:
+      213: -2451453556662622602
+    second: towers_large_10
+  - first:
+      213: -2520609685680627869
+    second: towers_large_11
+  - first:
+      213: 9174115903676904820
+    second: towers_large_12
+  - first:
+      213: 3513697853233125992
+    second: towers_large_13
+  - first:
+      213: -2308731319697348408
+    second: towers_large_14
+  - first:
+      213: 4130322435906404637
+    second: towers_large_15
+  - first:
+      213: -7830993851726380158
+    second: towers_large_16
+  - first:
+      213: 536117093030882595
+    second: towers_large_17
+  - first:
+      213: 8050394035387876977
+    second: towers_large_18
+  - first:
+      213: 9215499965098842402
+    second: towers_large_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: towers_large_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1152
+        width: 264
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafaab938d3384730800000000000000
+      internalID: 3983490874183692203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_1
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1152
+        width: 220
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb917768f90055fe0800000000000000
+      internalID: -1201053040468616773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_2
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1152
+        width: 296
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ced1e1f40373230800000000000000
+      internalID: 3618413941981310034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_3
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1156
+        width: 208
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440d9899a0dd85960800000000000000
+      internalID: 7591060209528328260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_4
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1156
+        width: 184
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8ac1e72f54ba390800000000000000
+      internalID: -7806068621316413197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_5
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 768
+        width: 296
+        height: 344
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c6e8d12240b1330800000000000000
+      internalID: 3682541664876784653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_6
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 768
+        width: 264
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ed56ea68ca3aaa0800000000000000
+      internalID: -6150882971606458798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_7
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 768
+        width: 264
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207e5b70b073c62f0800000000000000
+      internalID: -978346498532710654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_8
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 768
+        width: 280
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734c1895ef39e1fe0800000000000000
+      internalID: -1216372128710802377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_9
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 768
+        width: 296
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0d04717a9d09d10800000000000000
+      internalID: 2130441935419134139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_10
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 384
+        width: 332
+        height: 308
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676a1c38affaafdd0800000000000000
+      internalID: -2451453556662622602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_11
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 384
+        width: 332
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fd89b78def40dd0800000000000000
+      internalID: -2520609685680627869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_12
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 384
+        width: 332
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4757ceecec1015f70800000000000000
+      internalID: 9174115903676904820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_13
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 384
+        width: 332
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a5306c49923c030800000000000000
+      internalID: 3513697853233125992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_14
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 384
+        width: 376
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8ee9fc81db5ffd0800000000000000
+      internalID: -2308731319697348408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 240
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1107004f5ad15930800000000000000
+      internalID: 4130322435906404637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_16
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 264
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283c49d0598b25390800000000000000
+      internalID: -7830993851726380158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_17
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 0
+        width: 332
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dee18d7aba07700800000000000000
+      internalID: 536117093030882595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_18
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 0
+        width: 292
+        height: 348
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3689553}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176c73de8beb8bf60800000000000000
+      internalID: 8050394035387876977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: towers_large_19
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 0
+        width: 248
+        height: 372
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2295757746804ef70800000000000000
+      internalID: 9215499965098842402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e2f470027a6a155428b5e7116dbe7e73
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      towers_large_0: 3983490874183692203
+      towers_large_1: -1201053040468616773
+      towers_large_10: -2451453556662622602
+      towers_large_11: -2520609685680627869
+      towers_large_12: 9174115903676904820
+      towers_large_13: 3513697853233125992
+      towers_large_14: -2308731319697348408
+      towers_large_15: 4130322435906404637
+      towers_large_16: -7830993851726380158
+      towers_large_17: 536117093030882595
+      towers_large_18: 8050394035387876977
+      towers_large_19: 9215499965098842402
+      towers_large_2: 3618413941981310034
+      towers_large_3: 7591060209528328260
+      towers_large_4: -7806068621316413197
+      towers_large_5: 3682541664876784653
+      towers_large_6: -6150882971606458798
+      towers_large_7: -978346498532710654
+      towers_large_8: -1216372128710802377
+      towers_large_9: 2130441935419134139
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
